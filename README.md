@@ -1,2 +1,2 @@
-# firstrepo
-I'm gonna be rich
+# first-repo
+How to get rich in GitHub
